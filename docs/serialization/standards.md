@@ -12,4 +12,4 @@ The Mojo libraries on this site cover these standards:
 
 {{ standards_table() }}
 
-The benchmark groups serializers into families, including schema-driven formats and schema-less formats. That grouping is explained on [Serialization categories](https://leo-gan.github.io/GLD.SerializerBenchmark/analysis/serialization_categories/).
+The benchmark groups serializers into families, including schema-driven formats and schema-less formats. That grouping is explained on [Format families](https://leo-gan.github.io/GLD.SerializerBenchmark/analysis/families/).

@@ -1,5 +1,5 @@
 site_name: Serialization
-site_description: Links to GLD.SerializerBenchmark and the Mojo 1.1 gld-* serialization libraries.
+site_description: Links to GLD.SerializerBenchmark, Kiln, and the gld-* serialization libraries.
 site_url: https://leo-gan.github.io/serialization/
 repo_url: https://github.com/leo-gan/serialization
 repo_name: leo-gan/serialization

@@ -9,6 +9,7 @@ A URL must start with https://. A serializer type is schema or schema-less.
 A library must name a standard that exists in the catalog.
 
 To add a library, add a catalog entry and run python main.py.
+A language that is not already listed also needs an entry in LANGUAGES and LANGUAGE_LABELS.
 The start page and the README then list its documentation link.
 """
 
@@ -39,6 +40,7 @@ LANGUAGES = (
     "php",
     "kotlin",
     "fortran",
+    "asm",
 )
 SERIALIZER_TYPES = {"schema", "schema-less"}
 RETIRED_KEYS = ("measurements", "planned_measurements", "languages")
@@ -132,9 +134,9 @@ PERSPECTIVES = (
 )
 # The Kiln name links to the specification. The phrase after it is the description.
 KILN_SPEC = "https://leo-gan.github.io/gld-kiln/spec/"
-KILN_SUFFIX = " - serialization standard for ML/AI and Web"
+KILN_SUFFIX = " - positional little-endian wire format for records and tensors"
 # The count is the README summary. It is not a total computed from the catalog.
-BENCHMARK_SUFFIX = " for 14 languages, ~20 standards, ~300 serializers, Compliance tests"
+BENCHMARK_SUFFIX = " for 14 languages, ~30 standards, ~400 serializers, Compliance tests"
 GLD_GROUP = "GLD serializers - cover missed standards and Kiln"
 
 
@@ -166,6 +168,7 @@ LANGUAGE_LABELS = {
     "php": "PHP",
     "kotlin": "Kotlin",
     "fortran": "Fortran",
+    "asm": "Assembly",
 }
 
 
@@ -208,7 +211,7 @@ def hub_markdown(benchmark: dict, libraries: list[dict], *, page: bool = False) 
     kiln.sort(key=lambda library: (_language_sort_key(library["language"]), library["name"]))
     if kiln:
         kiln_name = _named_link("Kiln", KILN_SPEC)
-        # The colon follows the description, so the page keeps it. Dropping it would join "Web" to the first library.
+        # The colon follows the description, so the page keeps it. Dropping it would join the description to the first library.
         lines.append(
             f"- **{kiln_name}**{KILN_SUFFIX}: {_library_links(kiln, separator, page=page)}"
         )

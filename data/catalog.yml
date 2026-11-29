@@ -271,3 +271,9 @@ libraries:
     language: csharp
     repository: https://github.com/leo-gan/gld-kiln-csharp
     documentation: https://leo-gan.github.io/gld-kiln-csharp/
+  - id: gld-kiln-asm
+    name: gld-kiln-asm
+    standard: kiln
+    language: asm
+    repository: https://github.com/leo-gan/gld-kiln-asm
+    documentation: https://leo-gan.github.io/gld-kiln-asm/
