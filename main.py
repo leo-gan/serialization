@@ -41,6 +41,8 @@ LANGUAGES = (
     "kotlin",
     "fortran",
     "asm",
+    "blood",
+    "rattle",
 )
 SERIALIZER_TYPES = {"schema", "schema-less"}
 RETIRED_KEYS = ("measurements", "planned_measurements", "languages")
@@ -134,9 +136,9 @@ PERSPECTIVES = (
 )
 # The Kiln name links to the specification. The phrase after it is the description.
 KILN_SPEC = "https://leo-gan.github.io/gld-kiln/spec/"
-KILN_SUFFIX = " - positional little-endian wire format for records and tensors"
+KILN_SUFFIX = " - serialization standard for AI/ML and Web"
 # The count is the README summary. It is not a total computed from the catalog.
-BENCHMARK_SUFFIX = " for 14 languages, ~30 standards, ~400 serializers, Compliance tests"
+BENCHMARK_SUFFIX = " for 16 languages, ~30 standards, ~400 serializers, Compliance tests"
 GLD_GROUP = "GLD serializers - cover missed standards and Kiln"
 
 
@@ -169,6 +171,8 @@ LANGUAGE_LABELS = {
     "kotlin": "Kotlin",
     "fortran": "Fortran",
     "asm": "Assembly",
+    "blood": "Blood",
+    "rattle": "Rattle",
 }
 
 
