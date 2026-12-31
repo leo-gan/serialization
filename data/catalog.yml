@@ -277,3 +277,15 @@ libraries:
     language: asm
     repository: https://github.com/leo-gan/gld-kiln-asm
     documentation: https://leo-gan.github.io/gld-kiln-asm/
+  - id: gld-kiln-blood
+    name: gld-kiln-blood
+    standard: kiln
+    language: blood
+    repository: https://github.com/leo-gan/gld-kiln-blood
+    documentation: https://leo-gan.github.io/gld-kiln-blood/
+  - id: gld-kiln-rattle
+    name: gld-kiln-rattle
+    standard: kiln
+    language: rattle
+    repository: https://github.com/leo-gan/gld-kiln-rattle
+    documentation: https://leo-gan.github.io/gld-kiln-rattle/
